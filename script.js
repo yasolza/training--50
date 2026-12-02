@@ -42,14 +42,3 @@ if (formularioAnamnese) {
     });
 
 }
-
-const saudacao = document.querySelector("#saudacao");
-if (saudacao) {
-    const nomeSalvo = localStorage.getItem("nome");
-
-    if(nomeSalvo) {
-        saudacao.textContent = "Olá, " + nomeSalvo + "!";
-    }
-    
-    
-}

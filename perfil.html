@@ -7,18 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-         <img src="logo.png" alt="logo training +50" class="logo">
-        
-        <p>Meu perfil</p>
-
-        <nav>
-            <a href="historico.html">
-              Histórico
-            </a>
-
-        </nav>
-    </header>
+   <div id="root" data-frase="Meu perfil" data-menu="true"></div>
 
     <main>
         <section>
@@ -90,11 +79,11 @@
 
         <section>
             <h2>Sair da conta</h2>
-            <button type="button">
+            <button class="btn-perfil">
                 Sair da conta
             </button>
         </section>
     </main>
-    
+    <script type="module" src="./main.jsx"></script>
 </body>
 </html>

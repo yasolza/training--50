@@ -7,18 +7,11 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-         <img src="logo.png" alt="logo training +50" class="logo">
-        
-        <nav>
-            <a href="perfil.html">Meu perfil</a>
-            <a href="historico.html">Meu histórico</a>
-        </nav>
-    </header>
+   <div id="root" data-frase="" data-menu="true"></div>
 
     <main>
         <section class="boas-vindas">
-            <h2 id="saudacao">Olá!</h2>
+            <div id="saudacao-react"></div>
             <P class="msg-home"> 
              💚 Vamos cuidar da sua saúde hoje? </P>
             <img src="treino1.jpg"
@@ -36,5 +29,6 @@
 
     </main>
     <script src="script.js"></script>
-</body>
+    <script type="module" src="./main.jsx"></script>
+</body> 
 </html>
